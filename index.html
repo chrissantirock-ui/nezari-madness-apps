@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nezari Madness Apps — Small apps, built by Rocky Santiago</title>
+<meta name="description" content="Nezari Madness Apps: small, useful apps built by Rocky Santiago — Trove, Instructions Included, Puzzle Quest, Acoustic Ghosts, and Live Room.">
+<style>
+  :root{
+    --bg:#0b0e13; --bg2:#11151d; --card:#151a24; --card-edge:#232b3a;
+    --text:#eef1f6; --muted:#9aa6b8; --accent:#ffb454; --accent2:#5eead4;
+    --live:#34d399; --soon:#fbbf24;
+    --radius:18px;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    background:radial-gradient(1200px 600px at 50% -10%, #1b2436 0%, var(--bg) 55%) fixed, var(--bg);
+    color:var(--text); line-height:1.55; -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit;}
+  .wrap{max-width:1080px; margin:0 auto; padding:0 20px;}
+  header{padding:72px 0 26px; text-align:center;}
+  .mark{
+    display:inline-flex; align-items:center; justify-content:center;
+    width:64px; height:64px; border-radius:18px; margin-bottom:20px;
+    background:linear-gradient(135deg,#ffb454,#ff7847);
+    font-size:30px; font-weight:800; color:#1a1206; letter-spacing:-1px;
+    box-shadow:0 10px 30px rgba(255,150,60,.25);
+  }
+  h1{font-size:clamp(34px,6vw,54px); font-weight:800; letter-spacing:-1.5px; line-height:1.05;}
+  h1 .grad{background:linear-gradient(90deg,var(--accent),#ff7847); -webkit-background-clip:text; background-clip:text; color:transparent;}
+  .sub{margin-top:14px; font-size:clamp(16px,2.6vw,20px); color:var(--muted);}
+  .grid{
+    display:grid; grid-template-columns:repeat(2,1fr); gap:22px;
+    padding:38px 0 10px;
+  }
+  .card{
+    background:linear-gradient(180deg,var(--card),var(--bg2));
+    border:1px solid var(--card-edge); border-radius:var(--radius);
+    padding:26px; display:flex; flex-direction:column; gap:14px;
+    transition:transform .18s ease, border-color .18s ease;
+  }
+  .card:hover{transform:translateY(-3px); border-color:#33405a;}
+  .card.featured{grid-column:1 / -1;}
+  .badge{
+    align-self:flex-start; font-size:11px; font-weight:700; letter-spacing:1.2px;
+    text-transform:uppercase; padding:5px 10px; border-radius:999px; border:1px solid;
+  }
+  .badge.live{color:var(--live); border-color:rgba(52,211,153,.45); background:rgba(52,211,153,.08);}
+  .badge.soon{color:var(--soon); border-color:rgba(251,191,36,.45); background:rgba(251,191,36,.08);}
+  .card h2{font-size:26px; font-weight:800; letter-spacing:-.5px;}
+  .card .tag{color:var(--accent2); font-size:13px; font-weight:600; letter-spacing:.4px; text-transform:uppercase;}
+  .card p{color:var(--muted); font-size:16px;}
+  .card p strong{color:var(--text); font-weight:600;}
+  .media{border-radius:12px; overflow:hidden; border:1px solid var(--card-edge); background:#000;}
+  .media video,.media img{display:block; width:100%; height:auto;}
+  .icon-row{display:flex; align-items:center; gap:18px;}
+  .icon-row img{width:92px; height:92px; border-radius:22px; border:1px solid var(--card-edge);}
+  .btn{
+    margin-top:auto; display:inline-block; text-align:center; text-decoration:none;
+    font-weight:700; font-size:15px; padding:13px 20px; border-radius:12px;
+    background:linear-gradient(135deg,#ffb454,#ff7847); color:#1a1206;
+    transition:filter .15s ease;
+  }
+  .btn:hover{filter:brightness(1.08);}
+  .btn.ghost{background:#1c2331; color:var(--text); border:1px solid var(--card-edge);}
+  .btn.disabled{background:#1c2331; color:var(--muted); border:1px dashed #33405a; cursor:default;}
+  .btn-row{display:flex; gap:10px; flex-wrap:wrap; margin-top:auto;}
+  .btn-row .btn{flex:1; min-width:140px;}
+  footer{
+    margin-top:56px; padding:30px 0 44px; border-top:1px solid var(--card-edge);
+    text-align:center; color:var(--muted); font-size:14px;
+  }
+  footer a{color:var(--accent); text-decoration:none;}
+  footer a:hover{text-decoration:underline;}
+  @media (max-width:720px){
+    .grid{grid-template-columns:1fr;}
+    header{padding:52px 0 18px;}
+    .card{padding:22px;}
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="mark">NM</div>
+      <h1>Nezari Madness <span class="grad">Apps</span></h1>
+      <p class="sub">Small apps, built by Rocky Santiago.</p>
+    </header>
+
+    <main class="grid">
+
+      <!-- TROVE -->
+      <section class="card featured">
+        <span class="badge soon">Coming Soon</span>
+        <div>
+          <div class="tag">Desktop · Windows &amp; Mac</div>
+          <h2>Trove</h2>
+        </div>
+        <p><strong>Find any file or folder on your computer in seconds.</strong>
+           One search box over everything you own — documents, photos, music, projects —
+           with kind filters and an inspector that shows you the file before you open it.</p>
+        <div class="media">
+          <video controls preload="metadata" poster="assets/trove-preview.png" playsinline>
+            <source src="assets/trove-demo.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+        </div>
+        <span class="btn disabled">Coming Soon — Microsoft Store planned</span>
+      </section>
+
+      <!-- INSTRUCTIONS INCLUDED -->
+      <section class="card">
+        <span class="badge soon">Coming Soon</span>
+        <div class="icon-row">
+          <img src="assets/instructions-included-icon.png" alt="Instructions Included app icon">
+          <div>
+            <div class="tag">Family · Playbook Cards</div>
+            <h2>Instructions Included</h2>
+          </div>
+        </div>
+        <p><strong>Write the routine once — anyone can run the house.</strong>
+           Playbook Cards hand off any household job: the steps, where things live,
+           the watch-outs, and what “done” looks like — in one link the sitter,
+           partner, or grandma can just follow. No account needed.</p>
+        <span class="btn disabled">Coming Soon — in development</span>
+      </section>
+
+      <!-- PUZZLE QUEST -->
+      <section class="card">
+        <span class="badge live">Live</span>
+        <div>
+          <div class="tag">Kids · Puzzle Game</div>
+          <h2>Puzzle Quest</h2>
+        </div>
+        <p>A puzzle adventure game for kids — learning through play, one quest at a time.
+           Available now on the Amazon Appstore for <strong>$4.99</strong>.</p>
+        <a class="btn" href="https://www.amazon.com/dp/B0HW6DRY7Y" target="_blank" rel="noopener">Get it on Amazon Appstore</a>
+      </section>
+
+      <!-- ACOUSTIC GHOSTS -->
+      <section class="card">
+        <span class="badge live">Live</span>
+        <div>
+          <div class="tag">Music · Web App</div>
+          <h2>Acoustic Ghosts</h2>
+        </div>
+        <p>A browser music studio with a built-in beat maker — layer sounds, chase ghosts
+           of songs, and make something new. Runs right in your browser, nothing to install.</p>
+        <a class="btn" href="https://chrissantirock-ui.github.io/acoustic-ghosts-web/" target="_blank" rel="noopener">Open the app</a>
+      </section>
+
+      <!-- LIVE ROOM -->
+      <section class="card">
+        <span class="badge live">Live</span>
+        <div>
+          <div class="tag">Music · Web App · Open Source</div>
+          <h2>Live Room</h2>
+        </div>
+        <p>An 8-track, analog-style recording room in the browser — tape feel, real tracks,
+           no studio required. Free and open source under the MIT license.</p>
+        <div class="btn-row">
+          <a class="btn" href="https://chrissantirock-ui.github.io/live-room/" target="_blank" rel="noopener">Open the app</a>
+          <a class="btn ghost" href="https://github.com/chrissantirock-ui/live-room" target="_blank" rel="noopener">View source</a>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      <p>© 2026 Nezari Madness Apps · Rocky Santiago</p>
+      <p style="margin-top:8px;">More on GitHub: <a href="https://github.com/chrissantirock-ui" target="_blank" rel="noopener">github.com/chrissantirock-ui</a></p>
+    </footer>
+  </div>
+</body>
+</html>
